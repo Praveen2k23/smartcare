@@ -1,0 +1,5 @@
+[13-Aug-2026 11:25:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'eranqapv_reel_generator.teachers' doesn't exist in /home/eranqapv/proforge.site/teacher/teacher_login.php:38
+Stack trace:
+#0 /home/eranqapv/proforge.site/teacher/teacher_login.php(38): mysqli->prepare()
+#1 {main}
+  thrown in /home/eranqapv/proforge.site/teacher/teacher_login.php on line 38
